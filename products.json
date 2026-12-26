@@ -4,42 +4,42 @@
       "id": 1,
       "image": "images/headphones.webp",
       "name": "Wireless Headphones",
-      "price": 12424,
+      "price": 100,
       "stock": 24
     },
     {
       "id": 2,
       "image": "images/keyboard.png",
       "name": "Mechanical Keyboard",
-      "price": 7,
+      "price": 700,
       "stock": 12
     },
     {
       "id": 3,
       "image": "images/hub.jpg",
       "name": "USB-C Hub",
-      "price": 3,
+      "price": 300,
       "stock": 40
     },
     {
       "id": 4,
       "image": "images/stand.jpg",
       "name": "Laptop Stand",
-      "price": 0,
+      "price": 223,
       "stock": 0
     },
     {
       "id": 5,
       "image": "images/webcam.png",
       "name": "Webcam HD",
-      "price": 4674,
+      "price": 300,
       "stock": 18
     },
     {
       "id": 6,
       "image": "images/mousepad.jpg",
       "name": "Mouse Pad XL",
-      "price": 15,
+      "price": 150,
       "stock": 60
     }
   ],
