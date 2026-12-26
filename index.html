@@ -1,40 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Demo Tech Store</title>
-<style>
-  * { box-sizing: border-box; margin: 0; font-family: system-ui, sans-serif; }
-  body { background: #0d0b0a; color: #f5f0ea; padding: 40px 24px; }
-  .wrap { max-width: 960px; margin: 0 auto; }
-  .eyebrow { color: #ff3b2f; font-family: monospace; margin-bottom: 8px; }
-  h1 { font-size: 40px; margin-bottom: 8px; }
-  .sub { color: #b8aca2; margin-bottom: 32px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
-  .card { background: #171210; border: 1px solid #3a2320; border-radius: 12px; overflow: hidden; }
-  .card img { width: 100%; height: 180px; object-fit: cover; display: block; }
-  .body { padding: 18px 20px 20px; }
-  .name { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-  .price { font-size: 28px; font-weight: 800; color: #ff3b2f; }
-  .stock { color: #b8aca2; margin-top: 6px; font-size: 14px; }
-  .out { color: #ff3b2f; font-weight: 700; }
-  footer { margin-top: 40px; color: #8a7d73; font-size: 13px; font-family: monospace; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Tech Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      background: #0d0b0a;
+      color: #f5f0ea;
+      padding: 40px 24px;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      color: #ff3b2f;
+      font-family: monospace;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 8px;
+    }
+
+    .sub {
+      color: #b8aca2;
+      margin-bottom: 32px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #171210;
+      border: 1px solid #3a2320;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .body {
+      padding: 18px 20px 20px;
+    }
+
+    .name {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 28px;
+      font-weight: 800;
+      color: #ff3b2f;
+    }
+
+    .stock {
+      color: #b8aca2;
+      margin-top: 6px;
+      font-size: 14px;
+    }
+
+    .out {
+      color: #ff3b2f;
+      font-weight: 700;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #8a7d73;
+      font-size: 13px;
+      font-family: monospace;
+    }
+  </style>
 </head>
+
 <body>
-<div class="wrap">
-  <div class="eyebrow">[Demo Store]</div>
-  <h1>Demo Tech Store</h1>
-  <p class="sub">Live product prices, loaded from products.json</p>
-  <div class="grid" id="grid"></div>
-  <footer>Demo store built for price monitoring demonstration.</footer>
-</div>
-<script>
-fetch("products.json")
-  .then(r => r.json())
-  .then(data => {
-    document.getElementById("grid").innerHTML = data.products.map(p => `
+  <div class="wrap">
+    <div class="eyebrow">[Demo Store]</div>
+    <h1>Demo Tech Store</h1>
+    <p class="sub">Live product prices, loaded from products.json</p>
+    <div class="grid" id="grid"></div>
+    <footer>Demo store built for price monitoring demonstration.</footer>
+  </div>
+  <script>
+    fetch("products.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(data => {
+        document.getElementById("grid").innerHTML = data.products.map(p => `
       <div class="card">
         <img src="${p.image}" alt="${p.name}">
         <div class="body">
@@ -43,12 +116,13 @@ fetch("products.json")
           <div class="stock">${p.stock > 0 ? "In stock: " + p.stock : '<span class="out">Out of stock</span>'}</div>
         </div>
       </div>`).join("");
-  })
-  .catch(() => {
-    document.getElementById("grid").innerHTML =
-      '<p style="color:#b8aca2">Products load only when this page runs on a server. ' +
-      'Open it with VS Code Live Server, or after publishing on GitHub Pages.</p>';
-  });
-</script>
+      })
+      .catch(() => {
+        document.getElementById("grid").innerHTML =
+          '<p style="color:#b8aca2">Products load only when this page runs on a server. ' +
+          'Open it with VS Code Live Server, or after publishing on GitHub Pages.</p>';
+      });
+  </script>
 </body>
+
 </html>
