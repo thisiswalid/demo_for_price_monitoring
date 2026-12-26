@@ -9,7 +9,7 @@ load_dotenv()
 
 SITE_NAME = "Demo Tech Store"
 
-PRODUCTS_URL = "https://thisiswalid.github.io/demo_for_price_monitoring/products.json"
+PRODUCTS_URL = "https://raw.githubusercontent.com/thisiswalid/demo_for_price_monitoring/main/products.json"
 
 
 def send_telegram(message):
