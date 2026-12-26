@@ -4,21 +4,21 @@
       "id": 1,
       "image": "images/headphones.webp",
       "name": "Wireless Headphones",
-      "price": 523,
+      "price": 52,
       "stock": 24
     },
     {
       "id": 2,
       "image": "images/keyboard.png",
       "name": "Mechanical Keyboard",
-      "price": 750,
+      "price": 75,
       "stock": 12
     },
     {
       "id": 3,
       "image": "images/hub.jpg",
       "name": "USB-C Hub",
-      "price": 3325,
+      "price": 35,
       "stock": 40
     },
     {
@@ -39,7 +39,7 @@
       "id": 6,
       "image": "images/mousepad.jpg",
       "name": "Mouse Pad XL",
-      "price": 1765,
+      "price": 15,
       "stock": 60
     }
   ],
