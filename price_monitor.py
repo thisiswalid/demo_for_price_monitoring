@@ -1,3 +1,4 @@
+import csv
 import json
 import os
 import time
@@ -20,10 +21,18 @@ def send_telegram(message):
 
 
 def check_prices():
-    # The time value stops GitHub Pages from serving a cached old price.
+    # The time value stops GitHub from serving a cached old price.
     response = requests.get(PRODUCTS_URL, params={"t": int(time.time())}, timeout=20)
     print("Status:", response.status_code)
     data = response.json()
+
+    # Save all products to a CSV file (data extraction output).
+    with open("products.csv", "w", newline="", encoding="utf-8-sig") as file:
+        writer = csv.writer(file)
+        writer.writerow(["id", "name", "price", "stock"])
+        for product in data["products"]:
+            writer.writerow([product["id"], product["name"], product["price"], product["stock"]])
+    print("Saved products.csv")
 
     new_prices = {}
     for product in data["products"]:
