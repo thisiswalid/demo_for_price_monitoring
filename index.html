@@ -104,7 +104,7 @@
     <footer>Demo store built for price monitoring demonstration.</footer>
   </div>
   <script>
-    fetch("products.json?t=" + Date.now())
+    fetch("https://raw.githubusercontent.com/thisiswalid/demo_for_price_monitoring/main/products.json?t=" + Date.now())
       .then(r => r.json())
       .then(data => {
         document.getElementById("grid").innerHTML = data.products.map(p => `
