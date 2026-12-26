@@ -1,1 +1,47 @@
-{"products":[{"id":1,"image":"images/headphones.webp","name":"Wireless Headphones","price":50,"stock":24},{"id":2,"image":"images/keyboard.png","name":"Mechanical Keyboard","price":75,"stock":12},{"id":3,"image":"images/hub.jpg","name":"USB-C Hub","price":35,"stock":40},{"id":4,"image":"images/stand.jpg","name":"Laptop Stand","price":28,"stock":0},{"id":5,"image":"images/webcam.png","name":"Webcam HD","price":45,"stock":18},{"id":6,"image":"images/mousepad.jpg","name":"Mouse Pad XL","price":15,"stock":60}],"store":"Demo Tech Store"}
+{
+  "products": [
+    {
+      "id": 1,
+      "image": "images/headphones.webp",
+      "name": "Wireless Headphones",
+      "price": 523,
+      "stock": 24
+    },
+    {
+      "id": 2,
+      "image": "images/keyboard.png",
+      "name": "Mechanical Keyboard",
+      "price": 750,
+      "stock": 12
+    },
+    {
+      "id": 3,
+      "image": "images/hub.jpg",
+      "name": "USB-C Hub",
+      "price": 3325,
+      "stock": 40
+    },
+    {
+      "id": 4,
+      "image": "images/stand.jpg",
+      "name": "Laptop Stand",
+      "price": 28,
+      "stock": 0
+    },
+    {
+      "id": 5,
+      "image": "images/webcam.png",
+      "name": "Webcam HD",
+      "price": 4674,
+      "stock": 18
+    },
+    {
+      "id": 6,
+      "image": "images/mousepad.jpg",
+      "name": "Mouse Pad XL",
+      "price": 1765,
+      "stock": 60
+    }
+  ],
+  "store": "Demo Tech Store"
+}

@@ -9,9 +9,7 @@ load_dotenv()
 
 SITE_NAME = "Demo Tech Store"
 
-# After GitHub Pages is live, replace this with your real link, for example:
-# https://thisiswalid.github.io/demo-shop/products.json
-PRODUCTS_URL = "https://thisiswalid.github.io/demo-shop/products.json"
+PRODUCTS_URL = "https://thisiswalid.github.io/demo_for_price_monitoring/products.json"
 
 
 def send_telegram(message):
@@ -75,4 +73,4 @@ def check_prices():
 while True:
     check_prices()
     print("Waiting 1 minute for next check...")
-    time.sleep(60)
+    time.sleep(10)
