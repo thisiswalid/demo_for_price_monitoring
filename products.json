@@ -4,28 +4,28 @@
       "id": 1,
       "image": "images/headphones.webp",
       "name": "Wireless Headphones",
-      "price": 52,
+      "price": 5,
       "stock": 24
     },
     {
       "id": 2,
       "image": "images/keyboard.png",
       "name": "Mechanical Keyboard",
-      "price": 75,
+      "price": 7,
       "stock": 12
     },
     {
       "id": 3,
       "image": "images/hub.jpg",
       "name": "USB-C Hub",
-      "price": 35,
+      "price": 3,
       "stock": 40
     },
     {
       "id": 4,
       "image": "images/stand.jpg",
       "name": "Laptop Stand",
-      "price": 28,
+      "price": 0,
       "stock": 0
     },
     {

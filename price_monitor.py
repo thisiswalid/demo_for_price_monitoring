@@ -72,5 +72,5 @@ def check_prices():
 
 while True:
     check_prices()
-    print("Waiting 1 minute for next check...")
+    print("Waiting for next check...")
     time.sleep(10)
