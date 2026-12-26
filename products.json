@@ -5,84 +5,84 @@
       "id": 1,
       "image": "images/headphones.webp",
       "name": "Wireless Headphones",
-      "price": 200,
+      "price": 654,
       "stock": 24
     },
     {
       "id": 2,
       "image": "images/keyboard.png",
       "name": "Mechanical Keyboard",
-      "price": 100,
+      "price": 354,
       "stock": 12
     },
     {
       "id": 3,
       "image": "images/hub.jpg",
       "name": "USB-C Hub",
-      "price": 400,
+      "price": 646,
       "stock": 40
     },
     {
       "id": 4,
       "image": "images/stand.jpg",
       "name": "Laptop Stand",
-      "price": 500,
+      "price": 464,
       "stock": 0
     },
     {
       "id": 5,
       "image": "images/webcam.png",
       "name": "Webcam HD",
-      "price": 200,
+      "price": 376,
       "stock": 18
     },
     {
       "id": 6,
       "image": "images/mousepad.jpg",
       "name": "Mouse Pad XL",
-      "price": 100,
+      "price": 3467,
       "stock": 60
     },
     {
       "id": 7,
       "image": "images/headphones.webp",
       "name": "Noise Cancelling Earbuds",
-      "price": 200,
+      "price": 3467,
       "stock": 32
     },
     {
       "id": 8,
       "image": "images/keyboard.png",
       "name": "Gaming Keyboard RGB",
-      "price": 500,
+      "price": 577,
       "stock": 9
     },
     {
       "id": 9,
       "image": "images/hub.jpg",
       "name": "USB-C Docking Station",
-      "price": 500,
+      "price": 3453,
       "stock": 15
     },
     {
       "id": 10,
       "image": "images/stand.jpg",
       "name": "Aluminium Laptop Stand",
-      "price": 100,
+      "price": 634,
       "stock": 21
     },
     {
       "id": 11,
       "image": "images/webcam.png",
       "name": "Webcam 4K Pro",
-      "price": 40,
+      "price": 56436,
       "stock": 7
     },
     {
       "id": 12,
       "image": "images/mousepad.jpg",
       "name": "Desk Mat Leather",
-      "price": 1060,
+      "price": 53,
       "stock": 45
     }
   ]

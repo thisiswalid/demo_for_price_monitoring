@@ -17,12 +17,20 @@ def send_telegram(message):
     token = os.getenv("TELEGRAM_BOT_TOKEN")
     chat_id = os.getenv("TELEGRAM_CHAT_ID")
     url = f"https://api.telegram.org/bot{token}/sendMessage"
-    requests.post(url, data={"chat_id": chat_id, "text": message}, timeout=20)
+    try:
+        requests.post(url, data={"chat_id": chat_id, "text": message}, timeout=20)
+    except requests.exceptions.RequestException as error:
+        print("Telegram alert failed:", error)
+    time.sleep(1)
 
 
 def check_prices():
     # The time value stops GitHub from serving a cached old price.
-    response = requests.get(PRODUCTS_URL, params={"t": int(time.time())}, timeout=20)
+    try:
+        response = requests.get(PRODUCTS_URL, params={"t": int(time.time())}, timeout=20)
+    except requests.exceptions.RequestException as error:
+        print("Could not fetch products:", error)
+        return
     print("Status:", response.status_code)
     data = response.json()
 
